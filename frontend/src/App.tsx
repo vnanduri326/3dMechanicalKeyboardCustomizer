@@ -1,5 +1,6 @@
 // frontend/src/App.tsx
 import React, { useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import './styles/customizer.css';
 import {
   CatalogFilters,
@@ -219,6 +220,7 @@ export default function App() {
           onClose={() => setInfoOpen(false)}
         />
       )}
+      <Analytics />
     </div>
   );
 }
